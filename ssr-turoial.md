@@ -32,3 +32,8 @@ ios项目需要xcode开发者账号编译（这个才是ios手机版的）：htt
 android手机版 下载页面：https://github.com/shadowsocks/shadowsocks-android/releases
 
 Android手机下载地址：https://github.com/shadowsocks/shadowsocks-android/releases/download/v4.6.1/shadowsocks--universal-4.6.1.apk
+
+参考
+https://my.oschina.net/u/924639/blog/1594144
+https://lvii.gitbooks.io/outman/content/
+http://www.nihon.studio/internet/121.html
